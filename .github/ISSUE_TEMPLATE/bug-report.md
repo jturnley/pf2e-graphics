@@ -3,7 +3,7 @@ name: Bug Report
 about: Create a report to help us improve
 title: "[BUG] Title"
 labels: Bug
-assignees: MrVauxs
+assignees: jturnley
 ---
 
 ### Description

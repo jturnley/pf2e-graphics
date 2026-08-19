@@ -5,6 +5,8 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](<https://keepachangelog.com/en/1.1.0/>),
 and this project adheres to [Semantic Versioning](<https://semver.org/spec/v2.0.0.html>).
 
+This is a community-maintained fork of [MrVauxs/pf2e-graphics](https://github.com/MrVauxs/pf2e-graphics), which was retired by its original author. Entries up to and including `1.0.0-alpha.14` are the original project's history; everything under **Unreleased** is the fork's work. Issue and comparison links in the historical entries point at the original repository, where they still resolve.
+
 ## [Unreleased]
 
 ### Added
@@ -21,6 +23,7 @@ and this project adheres to [Semantic Versioning](<https://semver.org/spec/v2.0.
 
 - **Foundry VTT v13 or v14 is now required.** Support for v12 has been dropped.
 - Sequencer v4.0.0 and PF2e system v8.4.0 are now the minimum supported versions.
+- Module manifest, README, and issue links now point at this fork rather than the retired upstream repository, so update checks no longer pull users back onto the abandoned build. The module ID remains `pf2e-graphics` so existing installs upgrade in place and keep their custom animations.
 
 ### Fixed
 
@@ -647,7 +650,7 @@ and this project adheres to [Semantic Versioning](<https://semver.org/spec/v2.0.
 - Moved internal structure
 - Pre-release versions to be semver compliant
 
-[Unreleased]: https://github.com/MrVauxs/pf2e-graphics/compare/v1.0.0-alpha.14...HEAD
+[Unreleased]: https://github.com/jturnley/pf2e-graphics/compare/v1.0.0-alpha.14...HEAD
 [1.0.0-alpha.14]: https://github.com/MrVauxs/pf2e-graphics/compare/v1.0.0-alpha.13...v1.0.0-alpha.14
 [1.0.0-alpha.13]: https://github.com/MrVauxs/pf2e-graphics/compare/v1.0.0-alpha.12...v1.0.0-alpha.13
 [1.0.0-alpha.12]: https://github.com/MrVauxs/pf2e-graphics/compare/v1.0.0-alpha.11...v1.0.0-alpha.12
